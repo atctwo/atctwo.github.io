@@ -89,7 +89,7 @@ Despite being a by-product of a few other projects, it's kinda turned into a pro
 It (currently) contains a full SIP server for softphones, a DECT base station for cordless phones, and an ATA for use with analog phones.  If I make any changes to the stack I'll hopefully remember to update it here!
 
 <figure class="cool-figure">
-    <img src="/projects/sipstack/sipstack-front.JPG" alt="Picture of the sipstack.  A 4U 10-inch server rack sits on a colourful desk mat with monitors in the background.  The front side is covered in panels with lots of cables going between different bits of equipment, with a large base station sitting on top.  The clear plastic side panel is visible, showing the reflection of a laptop.">
+    <img src="/projects/sipstack/sipstack-front.JPG" alt="Picture of the sipstack.  A 4U 10-inch server rack sits on a colourful desk mat with monitors in the background.  The front of the rack contains four panels - from top down: a blanking panel with sipstack!! written on it, a brush panel, a shelf with a hAP ac router and an HT801 ATA, and a Mac Mini mounted using a 3D printed enclosure.   on top of the rack sits a DECT base station.  to the left of the rack there's a docked Gigaset cordless phone">
 </figure>
 
 # Background
