@@ -89,7 +89,7 @@ Despite being a by-product of a few other projects, it's kinda turned into a pro
 It (currently) contains a full SIP server for softphones, a DECT base station for cordless phones, and an ATA for use with analog phones.  If I make any changes to the stack I'll hopefully remember to update it here!
 
 <figure class="cool-figure">
-    <img src="sipstack-front.JPG" alt="Picture of the sipstack.  A 4U 10-inch server rack sits on a colourful desk mat with monitors in the background.  The front side is covered in panels with lots of cables going between different bits of equipment, with a large base station sitting on top.  The clear plastic side panel is visible, showing the reflection of a laptop.">
+    <img src="/projects/sipstack/sipstack-front.JPG" alt="Picture of the sipstack.  A 4U 10-inch server rack sits on a colourful desk mat with monitors in the background.  The front side is covered in panels with lots of cables going between different bits of equipment, with a large base station sitting on top.  The clear plastic side panel is visible, showing the reflection of a laptop.">
 </figure>
 
 # Background
@@ -109,13 +109,13 @@ This became a kind of project in it's own right, which I've been calling **sipst
 
 # Hardware
 <figure class="cool-figure">
-    <img src="sipstack.svg" alt="Diagram showing the different components of the sipstack and how they're connected (both in terms of data and power)">
+    <img src="/projects/sipstack/sipstack.svg" alt="Diagram showing the different components of the sipstack and how they're connected (both in terms of data and power)">
 </figure>
 
 ## Components
 <table class="table sipstack-tbl" markdown=1>
 <tr>
-<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="hapac2.JPG" alt="a hAP ac router sitting on a wooden surface.  it's got a sticker stuck to it, showing a picture of a hAP ac router covered in heart emojis"></td>
+<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="/projects/sipstack/hapac2.JPG" alt="a hAP ac router sitting on a wooden surface.  it's got a sticker stuck to it, showing a picture of a hAP ac router covered in heart emojis"></td>
 <td markdown=1>
 
 Each component talks to each other over a network, which is managed by my beloved [Mikrotik hAP ac](https://mikrotik.com/product/RB962UiGS-5HacT2HnT).  The router serves the following main functions:
@@ -128,7 +128,7 @@ Each component talks to each other over a network, which is managed by my belove
 </tr>
 
 <tr>
-<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="macmini.JPG" alt="a picture of a mac mini sitting on a colourful desk mat.  it's a square block of aluminium with the apple logo shown on top"></td>
+<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="/projects/sipstack/macmini.JPG" alt="a picture of a mac mini sitting on a colourful desk mat.  it's a square block of aluminium with the apple logo shown on top"></td>
 <td markdown=1>
 
 The main telephony component in the sipstack is the SIP server
@@ -145,7 +145,7 @@ The main telephony component in the sipstack is the SIP server
 </tr>
 
 <tr>
-<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="ht8012.JPG" alt="a small black box sitting on a wooden surface.  it has three ports (a blue RJ45, a green RJ11, and a black micro USB).  it has a little circular status LED section on top"></td>
+<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="/projects/sipstack/ht8012.JPG" alt="a small black box sitting on a wooden surface.  it has three ports (a blue RJ45, a green RJ11, and a black micro USB).  it has a little circular status LED section on top"></td>
 <td markdown=1>
 
 For connecting real analog phones, the sipstack has a [Grandstream HT801](https://www.grandstream.com/products/gateways-and-atas/analog-telephone-adaptors/product/ht801) Analog Telephone Adapter (ATA)
@@ -157,7 +157,7 @@ For connecting real analog phones, the sipstack has a [Grandstream HT801](https:
 </tr>
 
 <tr>
-<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="rfp35.JPG" alt="an RFP sitting on a colourful deskmat.  it takes the form of a nondescript grey box with four LEDs on the top, which are annotated with an adhesive label.  three ports are visible on the side"></td>
+<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="/projects/sipstack/rfp35.JPG" alt="an RFP sitting on a colourful deskmat.  it takes the form of a nondescript grey box with four LEDs on the top, which are annotated with an adhesive label.  three ports are visible on the side"></td>
 <td markdown=1>
 
 For connecting DECT phones, there is a Mitel RFP 35 IP
@@ -175,7 +175,7 @@ For connecting DECT phones, there is a Mitel RFP 35 IP
 The entire stack is powered from a single [Tecmojo 3-gang 10-inch PDU](https://tecmojo.co.uk/products/3-way-10-inch-rack-mount-pdu-13a) - this means the whole thing has a single power cord that can be plugged into any wall socket.  This PDU has a little power switch, so I can turn the entire stack on and off really easily!
 
 <figure class="cool-figure">
-    <img src="pdu.JPG" alt="Picture of the sipstack.  A 1U 10-inch power strip sitting on a colourful desk mat.  there are three type G (UK) power sockets and a little rocker switch covered by a cover.  there's a single mains cable coming out of it, going offscreen, then coming back into the picture with a UK mains plug on the end">
+    <img src="/projects/sipstack/pdu.JPG" alt="Picture of the sipstack.  A 1U 10-inch power strip sitting on a colourful desk mat.  there are three type G (UK) power sockets and a little rocker switch covered by a cover.  there's a single mains cable coming out of it, going offscreen, then coming back into the picture with a UK mains plug on the end">
 </figure>
 
 The hAP ac is powered with 48V via barrel jack from a power brick, meaning that port `ether5` can be used to supply slightly less than 48V to power the RFP via Power-over-Ethernet.  I had previously used a separate PoE injector to power the RFP, but running it off the hAP ac means that both devices can share a single socket on the PDU :)
@@ -199,7 +199,7 @@ The Mac Mini occupies the second mains socket on the PDU, being directly powered
 <table class="table sipstack-tbl" markdown=1>
 <tr>
 
-<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="rack.JPG" alt="???"></td>
+<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="/projects/sipstack/rack.JPG" alt="a picture of the rack sitting on a colourful desk mat, with nothing mounted inside it.  it's just the rack ears, side panels, bottom bracket and top lid (and handles)"></td>
 <td markdown=1>
 
 The stack is built into a [Tecmojo 4U 10-inch rack](https://tecmojo.com/products/tecmojo-4u-network-rack-10-inch-mini-server-rack-with-2-side-translucent-panels-2-top-handles-7-87-inch-deep-for-10-inch-it-equipment-a-v-devices-white)
@@ -211,7 +211,7 @@ The stack is built into a [Tecmojo 4U 10-inch rack](https://tecmojo.com/products
 </td>
 </tr>
 <tr>
-<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="hapac-ht801.JPG" alt="???"></td>
+<td class="sipstack-tbl-td-img"><img class="sipstack-tbl-img" src="/projects/sipstack/hapac-ht801.JPG" alt="the hAP ac and HT801 side-by-side in the shelf.  they are both surrounded on their sides by a hexagonal mesh wall, and the two components are held in by masking tape"></td>
 <td markdown=1>
 
 The hAP ac and HT801 are mounted into the same slot using [this parametric 10-inch shelf](https://makerworld.com/en/models/1795986-v2-1-1-parametric-10-inch-rack-shelf) by adonishi on MakerWorld
@@ -225,8 +225,8 @@ The hAP ac and HT801 are mounted into the same slot using [this parametric 10-in
 
 <tr>
 <td class="sipstack-tbl-td-img">
-    <img class="sipstack-tbl-img" src="macmini-rack.JPG" alt="???"><br><br>
-    <img class="sipstack-tbl-img" src="macmini-rack-installed.JPG" alt="???">
+    <img class="sipstack-tbl-img" src="/projects/sipstack/macmini-rack.JPG" alt="two 3D printed mounts.  they are 1U tall, have a cutout in the front panel to access the computer, and have a curved brackety thing to hold the Mac Mini around its circular base"><br><br>
+    <img class="sipstack-tbl-img" src="/projects/sipstack/macmini-rack-installed.JPG" alt="the two mounts mounted in the rack, with the Mac Mini between them.  you can see the Mac's circular base caught between the two">
 </td>
 <td markdown=1>
 
@@ -241,8 +241,8 @@ The Mac Mini is also mounted using a pair of [3D printed mounts](https://www.pri
 
 <tr>
 <td class="sipstack-tbl-td-img">
-    <img class="sipstack-tbl-img" src="rfp-sticky.JPG" alt="???"><br><br>
-    <img class="sipstack-tbl-img" src="rfp-sticky2.JPG" alt="???">
+    <img class="sipstack-tbl-img" src="/projects/sipstack/rfp-sticky.JPG" alt="a view of the top lid of the rack.  it has two command strip halves in the centre"><br><br>
+    <img class="sipstack-tbl-img" src="/projects/sipstack/rfp-sticky2.JPG" alt="the bottom of the RFP with two matching command strips in the center">
 </td>
 <td markdown=1>
 
@@ -257,7 +257,7 @@ The RFP 35 is attached to the top lid with command strips.
 
 <br><br>
 <figure class="cool-figure">
-    <img src="teto.jpg" width="500px" alt="A side profile of the rack.  It imprisons a Kasane Teto plush, due to her Crimes.">
+    <img src="/projects/sipstack/teto.jpg" width="500px" alt="A side profile of the rack.  It imprisons a Kasane Teto plush, due to her Crimes.">
 </figure>
 
 Thanks for reading!!  Hopefully you found this useful or at least interesting, and let me know if you have any thoughts or questions!! 
