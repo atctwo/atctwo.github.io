@@ -1,6 +1,14 @@
-- section_name: Electronics and Robotics Projects
-  description: Electrical engineering projects
+- section_name: Hardware(-adjacent) Projects
+  description: Electrical engineering, and electrical engineering adjacent projects
   projects:
+  - name: sipstack!
+    description: Portable VoIP-based telephone experiment cube
+    image: /projects/sipstack/sipstack-corner.JPG
+    image_alt: wrong image change this alex :p
+    link: /projects/sipstack
+    updated: December 2026
+    technologies: [linux, proxmox]
+
   - name: Cat Bot, or Scratch
     description: A friend-shaped antweight battlebot
     image: /assets/images/projects/catbot1.jpg

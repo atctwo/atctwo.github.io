@@ -149,6 +149,12 @@ virtualbox:
   colour: "#007489"
   url: https://www.virtualbox.org/
 
+proxmox:
+  icon: Proxmox.svg
+  name: Proxmox Virtual Environment
+  colour: "#E57000"
+  url: https://www.proxmox.com/en/products/proxmox-virtual-environment/features
+
 git:
   icon: Git.svg
   name: Git
